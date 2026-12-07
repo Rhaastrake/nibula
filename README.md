@@ -4,10 +4,11 @@
 [![License](https://img.shields.io/npm/l/nibula?color=blue)](LICENSE)
 ![Eleventy](https://img.shields.io/badge/built%20on-11ty-black?logo=eleventy)
 
-**Nibula** is an open source static site generator built on top of
-[Eleventy (11ty)](https://www.11ty.dev/), with one clear mission: make the jump
-from small hand-written practice sites to a real project setup as gentle as
-possible.
+**Nibula** is an open source static site scaffolder built on top of **Eleventy (11ty)**
+
+It has one clear mission: make the jump from small hand-written practice sites to a real project setup as gentle as possible.
+
+You stay close to the **HTML**, **CSS** and **JavaScript** you already know. Nunjucks, Markdown and data files are there when you want them, and a page written in plain HTML works just as well on day one.
 
 📖 **[Read the documentation](https://nibula.dev/docs/)**
 
