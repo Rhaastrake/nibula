@@ -5,6 +5,11 @@ All notable changes to Nibula are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2.4] - 2026-12-07
+
+### Fixed
+- Bootstrap Icons now render: the font URLs in `_bootstrap.scss` pointed to `/fonts/`, which answered 404, instead of `css/fonts/`, where the fonts are copied.
+
 ## [3.2.3] - 2026-12-02
 
 ### Changed
